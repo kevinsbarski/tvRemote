@@ -1,0 +1,378 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		18B48607D5C955C7F4E8A32E /* TouchpadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B6054CCE1860B670B6DF800 /* TouchpadView.swift */; };
+		30DDFE4883BCD0C73DCD7D82 /* TCLRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC55984436B62358DBCFA36B /* TCLRemoteApp.swift */; };
+		33C3FE01B0ECB20F6D43E44C /* PairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 077B81819D321AC528B269E8 /* PairingView.swift */; };
+		39DE6A40AFA73D4EFD1A1FF4 /* AppShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DAD61018E2F2B0AF33FC94 /* AppShortcut.swift */; };
+		437B027D93459353DC0EA9F9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B87CFFD175C59BF6AAD5826 /* SettingsView.swift */; };
+		511A708D2F62059EDB1B247D /* TVRemoteKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1C9266E65F4BF7A2EEBE6754 /* TVRemoteKit */; };
+		5A667EFAC20A50639B196A7F /* ApprovalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6CBB56AD4E1A5EB1B532A4D /* ApprovalView.swift */; };
+		6E7A9E090405EA19547594AB /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95434D7C97CA034250F6003B /* KeyboardView.swift */; };
+		7CF5C8BE339D9027211D805C /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19F6208685E3FDA460748AE4 /* RootView.swift */; };
+		A8B6C5FAC451C7845451C9A6 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 507F2DF760F3660880C4B80B /* AppModel.swift */; };
+		B89D33697A414C26D3825598 /* DebugSmokeTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DEFBD5F5FDA419C9C800FD8 /* DebugSmokeTest.swift */; };
+		C9D35D346C83266E63B97F2D /* DeviceDiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B56BEF26A6B8A5EE670071AA /* DeviceDiscoveryView.swift */; };
+		CEA9E65581AA53FCB71E7ED2 /* AppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA3910A7A5D000F585268996 /* AppsView.swift */; };
+		FA1E16CDE113CC1CF4153149 /* RemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6E8B7CB11CDE7B699220A4B /* RemoteView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		077B81819D321AC528B269E8 /* PairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingView.swift; sourceTree = "<group>"; };
+		19F6208685E3FDA460748AE4 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		21DAD61018E2F2B0AF33FC94 /* AppShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcut.swift; sourceTree = "<group>"; };
+		4EA4202F31E1DF8E9EDD2584 /* Core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Core; path = Core; sourceTree = SOURCE_ROOT; };
+		507F2DF760F3660880C4B80B /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		5B6054CCE1860B670B6DF800 /* TouchpadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchpadView.swift; sourceTree = "<group>"; };
+		7DEFBD5F5FDA419C9C800FD8 /* DebugSmokeTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSmokeTest.swift; sourceTree = "<group>"; };
+		8B87CFFD175C59BF6AAD5826 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		95434D7C97CA034250F6003B /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
+		B56BEF26A6B8A5EE670071AA /* DeviceDiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceDiscoveryView.swift; sourceTree = "<group>"; };
+		B6E8B7CB11CDE7B699220A4B /* RemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteView.swift; sourceTree = "<group>"; };
+		BA3910A7A5D000F585268996 /* AppsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppsView.swift; sourceTree = "<group>"; };
+		D6CBB56AD4E1A5EB1B532A4D /* ApprovalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApprovalView.swift; sourceTree = "<group>"; };
+		E1362749D8DF662B79C68571 /* TCLRemote.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TCLRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC55984436B62358DBCFA36B /* TCLRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TCLRemoteApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		58AA3059209954A5AAAAB554 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				511A708D2F62059EDB1B247D /* TVRemoteKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		05056C70F23BA23534011145 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				507F2DF760F3660880C4B80B /* AppModel.swift */,
+				D6CBB56AD4E1A5EB1B532A4D /* ApprovalView.swift */,
+				21DAD61018E2F2B0AF33FC94 /* AppShortcut.swift */,
+				BA3910A7A5D000F585268996 /* AppsView.swift */,
+				7DEFBD5F5FDA419C9C800FD8 /* DebugSmokeTest.swift */,
+				B56BEF26A6B8A5EE670071AA /* DeviceDiscoveryView.swift */,
+				95434D7C97CA034250F6003B /* KeyboardView.swift */,
+				077B81819D321AC528B269E8 /* PairingView.swift */,
+				B6E8B7CB11CDE7B699220A4B /* RemoteView.swift */,
+				19F6208685E3FDA460748AE4 /* RootView.swift */,
+				8B87CFFD175C59BF6AAD5826 /* SettingsView.swift */,
+				FC55984436B62358DBCFA36B /* TCLRemoteApp.swift */,
+				5B6054CCE1860B670B6DF800 /* TouchpadView.swift */,
+			);
+			name = Sources;
+			path = App/Sources;
+			sourceTree = "<group>";
+		};
+		25AE05DB29936D8AB1818C94 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				4EA4202F31E1DF8E9EDD2584 /* Core */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		64EA084314E744186A154A9E = {
+			isa = PBXGroup;
+			children = (
+				25AE05DB29936D8AB1818C94 /* Packages */,
+				05056C70F23BA23534011145 /* Sources */,
+				FDD66D58A30AFCC97306EE22 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FDD66D58A30AFCC97306EE22 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E1362749D8DF662B79C68571 /* TCLRemote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5BACE8FC71E9570A68208FA3 /* TCLRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42FADA477077B11C91586757 /* Build configuration list for PBXNativeTarget "TCLRemote" */;
+			buildPhases = (
+				9C99946636D44149E6C74C5C /* Sources */,
+				58AA3059209954A5AAAAB554 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TCLRemote;
+			packageProductDependencies = (
+				1C9266E65F4BF7A2EEBE6754 /* TVRemoteKit */,
+			);
+			productName = TCLRemote;
+			productReference = E1362749D8DF662B79C68571 /* TCLRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		02D4F0E67566D3F6B2069ADD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5BACE8FC71E9570A68208FA3 = {
+						DevelopmentTeam = V3U6UX949Q;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3E7D41742D53D7DE25EA6F54 /* Build configuration list for PBXProject "TCLRemote" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 64EA084314E744186A154A9E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				62F117427FDA3B1BA6445C65 /* XCLocalSwiftPackageReference "Core" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FDD66D58A30AFCC97306EE22 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5BACE8FC71E9570A68208FA3 /* TCLRemote */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C99946636D44149E6C74C5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8B6C5FAC451C7845451C9A6 /* AppModel.swift in Sources */,
+				39DE6A40AFA73D4EFD1A1FF4 /* AppShortcut.swift in Sources */,
+				5A667EFAC20A50639B196A7F /* ApprovalView.swift in Sources */,
+				CEA9E65581AA53FCB71E7ED2 /* AppsView.swift in Sources */,
+				B89D33697A414C26D3825598 /* DebugSmokeTest.swift in Sources */,
+				C9D35D346C83266E63B97F2D /* DeviceDiscoveryView.swift in Sources */,
+				6E7A9E090405EA19547594AB /* KeyboardView.swift in Sources */,
+				33C3FE01B0ECB20F6D43E44C /* PairingView.swift in Sources */,
+				FA1E16CDE113CC1CF4153149 /* RemoteView.swift in Sources */,
+				7CF5C8BE339D9027211D805C /* RootView.swift in Sources */,
+				437B027D93459353DC0EA9F9 /* SettingsView.swift in Sources */,
+				30DDFE4883BCD0C73DCD7D82 /* TCLRemoteApp.swift in Sources */,
+				18B48607D5C955C7F4E8A32E /* TouchpadView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		203008790A98F36665FC4DC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kevinsbarski.tclremote;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3AD9D2F53FB23C802D55BEF5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = V3U6UX949Q;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9CABE7E275B00E30748C6DD1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = V3U6UX949Q;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BF5D099F9523C5FECE86DD31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kevinsbarski.tclremote;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E7D41742D53D7DE25EA6F54 /* Build configuration list for PBXProject "TCLRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CABE7E275B00E30748C6DD1 /* Debug */,
+				3AD9D2F53FB23C802D55BEF5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		42FADA477077B11C91586757 /* Build configuration list for PBXNativeTarget "TCLRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				203008790A98F36665FC4DC5 /* Debug */,
+				BF5D099F9523C5FECE86DD31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		62F117427FDA3B1BA6445C65 /* XCLocalSwiftPackageReference "Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C9266E65F4BF7A2EEBE6754 /* TVRemoteKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TVRemoteKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 02D4F0E67566D3F6B2069ADD /* Project object */;
+}

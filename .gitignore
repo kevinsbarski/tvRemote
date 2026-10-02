@@ -1,0 +1,14 @@
+# Swift Package Manager build output
+Core/.build/
+.swiftpm/
+
+# Xcode per-user state and build output
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
